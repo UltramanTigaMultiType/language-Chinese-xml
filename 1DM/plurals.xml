@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="backup_days_ago">
+        <item quantity="other">%d 天前</item>
+        <item quantity="one">%d 天前</item>
+    </plurals>
+    <plurals name="backup_hours_ago">
+        <item quantity="other">%d 小时前</item>
+        <item quantity="one">%d 小时前</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="other">每 %d 天</item>
+        <item quantity="one">每天</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="other">; 重复 %d times</item>
+        <item quantity="one">; 重复一次</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">快进 %d 秒</item>
+        <item quantity="one">快进 %d 秒</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">后退 %d 秒</item>
+        <item quantity="one">后退 %d 秒</item>
+    </plurals>
+    <plurals name="hourly">
+        <item quantity="other">每 %d 小时</item>
+        <item quantity="one">每小时</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 条新通知</item>
+        <item quantity="one">%d 条新通知</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="other">用于 %d 个事件</item>
+        <item quantity="one">用于 %d 个事件</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="other">每 %d 天</item>
+        <item quantity="one">每 %d 天</item>
+    </plurals>
+    <plurals name="recurrence_interval_hourly">
+        <item quantity="other">每 %d 小时</item>
+        <item quantity="one">每 %d 小时</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="other">每 %d 月</item>
+        <item quantity="one">每 %d 月</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="other">每 %d 周</item>
+        <item quantity="one">每 %d 周</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="other">每 %d 年</item>
+        <item quantity="one">每 %d 年</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="other">每 %1$d 周于 %2$s</item>
+        <item quantity="one">每周于 %2$s</item>
+    </plurals>
+</resources>

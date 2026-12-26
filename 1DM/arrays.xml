@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25倍</item>
+        <item>0.5倍</item>
+        <item>0.75倍</item>
+        <item>正常</item>
+        <item>1.25倍</item>
+        <item>1.5倍</item>
+        <item>2倍</item>
+    </string-array>
+    <array name="keyguard_biometric_and_credential_exclude_vendors" />
+    <string-array name="languages">
+        <item>English</item>
+        <item>Default(Android OS)</item>
+        <item>हिंदी</item>
+        <item>Türkçe</item>
+        <item>Afrikaans</item>
+        <item>Amharic</item>
+        <item>中文(繁體)</item>
+        <item>中文(简体)</item>
+        <item>Czech</item>
+        <item>Español</item>
+        <item>Español(Latin America)</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Greek</item>
+        <item>עברית</item>
+        <item>Italiano</item>
+        <item>Indonesian</item>
+        <item>Japanese</item>
+        <item>한국어</item>
+        <item>Kurdî</item>
+        <item>Magyar</item>
+        <item>Persian(فارسی)</item>
+        <item>Português</item>
+        <item>Português(Brazil)</item>
+        <item>Русский</item>
+        <item>Polish</item>
+        <item>Slovak</item>
+        <item>Serbian</item>
+        <item>Ukrainian</item>
+        <item>Vietnamese</item>
+        <item>العربية</item>
+    </string-array>
+    <string-array name="proxy_choices_array">
+        <item>无</item>
+        <item>Orbot</item>
+        <item>I2P</item>
+        <item>手动</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>每小时重复</item>
+        <item>每天重复</item>
+        <item>每月重复</item>
+        <item>每周重复</item>
+        <item>每年重复</item>
+    </string-array>
+    <string-array name="repeat_by_nth_fri">
+        <item>在每月第一个星期五</item>
+        <item>在每月第二个星期五</item>
+        <item>在每月第三个星期五</item>
+        <item>在每月第四个星期五</item>
+        <item>在每月最后一个星期五</item>
+    </string-array>
+    <string-array name="repeat_by_nth_mon">
+        <item>在每月第一个星期一</item>
+        <item>在每月第二个星期一</item>
+        <item>在每月第三个星期一</item>
+        <item>在每月第四个星期一</item>
+        <item>在每月最后一个星期一</item>
+    </string-array>
+    <string-array name="repeat_by_nth_sat">
+        <item>在每月第一个星期六</item>
+        <item>在每月第二个星期六</item>
+        <item>在每月第三个星期六</item>
+        <item>在每月第四个星期六</item>
+        <item>在每月最后个星期六</item>
+    </string-array>
+    <string-array name="repeat_by_nth_sun">
+        <item>在每月第一个星期日</item>
+        <item>在每月第二个星期日</item>
+        <item>在每月第三个星期日</item>
+        <item>在每月第四个星期日</item>
+        <item>在每月最后一个星期日</item>
+    </string-array>
+    <string-array name="repeat_by_nth_thurs">
+        <item>每月第一个星期四</item>
+        <item>每月第一个星期四</item>
+        <item>每月第一个星期四</item>
+        <item>每月第一个星期四</item>
+        <item>每月第一个星期四</item>
+    </string-array>
+    <string-array name="repeat_by_nth_tues">
+        <item>每月第一个星期二</item>
+        <item>每月第二个星期二</item>
+        <item>每月第三个星期二</item>
+        <item>每月第四个星期二</item>
+        <item>每月最后一个星期二</item>
+    </string-array>
+    <string-array name="repeat_by_nth_wed">
+        <item>每月第一个星期三</item>
+        <item>每月第二个星期三</item>
+        <item>每月第三个星期三</item>
+        <item>每月第四个星期三</item>
+        <item>每月最后一个星期三</item>
+    </string-array>
+</resources>
